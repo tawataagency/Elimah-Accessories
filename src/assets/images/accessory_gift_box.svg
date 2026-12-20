@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F6FA"/>
+  <ellipse cx="200" cy="322" rx="128" ry="16" fill="#0B1259" fill-opacity="0.12"/>
+  <!-- Lid Behind -->
+  <path d="M90 120 Q200 100 310 120 L318 190 Q200 174 82 190 Z" fill="#131D73" stroke="#0B1259" stroke-width="2"/>
+  <path d="M104 128 Q200 112 296 128 L302 184 Q200 170 98 184 Z" fill="#F1F5F9"/>
+  <!-- Crescent emblem inside lid -->
+  <path d="M206 140a11 11 0 1 0 0 20 8.5 8.5 0 1 1 0-20Z" fill="#0B1259"/>
+  <!-- Box Base -->
+  <rect x="78" y="182" width="244" height="126" rx="18" fill="url(#boxNavy)"/>
+  <!-- Inner Velvet Tray -->
+  <rect x="94" y="194" width="212" height="60" rx="10" fill="#172285"/>
+  <!-- Pillows -->
+  <rect x="110" y="202" width="84" height="44" rx="14" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="206" y="202" width="84" height="44" rx="14" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Subtle Stitch Bands on Pillows -->
+  <line x1="152" y1="204" x2="152" y2="244" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="248" y1="204" x2="248" y2="244" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Silver Clasp Front -->
+  <rect x="184" y="268" width="32" height="8" rx="4" fill="#CBD5E1"/>
+  <defs>
+    <linearGradient id="boxNavy" x1="78" y1="182" x2="322" y2="308" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E2B8F"/>
+      <stop offset="0.55" stop-color="#0B1259"/>
+      <stop offset="1" stop-color="#070B38"/>
+    </linearGradient>
+  </defs>
+</svg>

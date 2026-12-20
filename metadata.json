@@ -1,0 +1,8 @@
+{
+  "name": "الیماه اکسسوری",
+  "description": "پیش‌نمایش فروشگاه اینترنتی الیماه اکسسوری— فروش آنلاین انواع ساعت مچی زنانه، مردانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

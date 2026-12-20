@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F6FA"/>
+  <ellipse cx="200" cy="368" rx="46" ry="8" fill="#0B1259" fill-opacity="0.09"/>
+  <!-- Upper Leather Strap -->
+  <rect x="172" y="34" width="56" height="92" rx="10" fill="#E6D5C7" stroke="#C5A38C" stroke-width="2"/>
+  <line x1="180" y1="44" x2="180" y2="118" stroke="#D1B7A4" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="220" y1="44" x2="220" y2="118" stroke="#D1B7A4" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Lower Leather Strap -->
+  <rect x="172" y="274" width="56" height="90" rx="10" fill="#E6D5C7" stroke="#C5A38C" stroke-width="2"/>
+  <line x1="180" y1="282" x2="180" y2="354" stroke="#D1B7A4" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="220" y1="282" x2="220" y2="354" stroke="#D1B7A4" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="200" cy="306" r="2.5" fill="#9E7E6B"/>
+  <circle cx="200" cy="324" r="2.5" fill="#9E7E6B"/>
+  <circle cx="200" cy="342" r="2.5" fill="#9E7E6B"/>
+  <!-- Lugs -->
+  <path d="M168 120 L176 120 L178 144 L165 144 Z" fill="#DDA08A"/>
+  <path d="M224 120 L232 120 L235 144 L222 144 Z" fill="#DDA08A"/>
+  <path d="M165 256 L178 256 L176 280 L168 280 Z" fill="#DDA08A"/>
+  <path d="M222 256 L235 256 L232 280 L224 280 Z" fill="#DDA08A"/>
+  <!-- Crown -->
+  <rect x="278" y="191" width="12" height="18" rx="4" fill="#CE8E78"/>
+  <!-- Rose Gold Case -->
+  <circle cx="200" cy="200" r="82" fill="url(#rgCase)"/>
+  <circle cx="200" cy="200" r="72" fill="#FFFDFB"/>
+  <!-- Subtle Hour Indices -->
+  <g stroke="#C88D79" stroke-width="2.5" stroke-linecap="round">
+    <line x1="200" y1="138" x2="200" y2="148"/>
+    <line x1="200" y1="252" x2="200" y2="262"/>
+    <line x1="138" y1="200" x2="148" y2="200"/>
+    <line x1="252" y1="200" x2="262" y2="200"/>
+    <line x1="231" y1="146" x2="226" y2="154"/>
+    <line x1="169" y1="146" x2="174" y2="154"/>
+    <line x1="254" y1="169" x2="246" y2="174"/>
+    <line x1="146" y1="169" x2="154" y2="174"/>
+    <line x1="231" y1="254" x2="226" y2="246"/>
+    <line x1="169" y1="254" x2="174" y2="246"/>
+    <line x1="254" y1="231" x2="246" y2="226"/>
+    <line x1="146" y1="231" x2="154" y2="226"/>
+  </g>
+  <!-- Crescent Motif -->
+  <path d="M204 166a7 7 0 1 0 0 12 5.4 5.4 0 1 1 0-12Z" fill="#0B1259" fill-opacity="0.72"/>
+  <!-- Hands -->
+  <line x1="200" y1="200" x2="172" y2="180" stroke="#B77561" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="235" y2="168" stroke="#B77561" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="5" fill="#B77561"/>
+  <circle cx="200" cy="200" r="2" fill="#FFFDFB"/>
+  <defs>
+    <linearGradient id="rgCase" x1="118" y1="118" x2="282" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2C8B6"/>
+      <stop offset="0.5" stop-color="#D4957E"/>
+      <stop offset="1" stop-color="#A66552"/>
+    </linearGradient>
+  </defs>
+</svg>

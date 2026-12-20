@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F6FA"/>
+  <ellipse cx="132" cy="348" rx="40" ry="7" fill="#0B1259" fill-opacity="0.1"/>
+  <ellipse cx="272" cy="336" rx="33" ry="6" fill="#0B1259" fill-opacity="0.1"/>
+
+  <!-- Left Watch (Men's 40mm - Brown Leather, Navy Dial) -->
+  <rect x="104" y="48" width="56" height="90" rx="8" fill="#5D3A24"/>
+  <rect x="104" y="256" width="56" height="86" rx="8" fill="#5D3A24"/>
+  <rect x="198" y="190" width="9" height="16" rx="3" fill="#94A3B8"/>
+  <circle cx="132" cy="198" r="68" fill="url(#silverRing)"/>
+  <circle cx="132" cy="198" r="59" fill="#0B1259"/>
+  <g stroke="#E2E8F0" stroke-width="2.5" stroke-linecap="round">
+    <line x1="132" y1="147" x2="132" y2="156"/>
+    <line x1="132" y1="240" x2="132" y2="249"/>
+    <line x1="81" y1="198" x2="90" y2="198"/>
+    <line x1="174" y1="198" x2="183" y2="198"/>
+  </g>
+  <line x1="132" y1="198" x2="108" y2="180" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="132" y1="198" x2="156" y2="168" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="132" cy="198" r="4" fill="#FFFFFF"/>
+
+  <!-- Right Watch (Women's 32mm - Brown Leather, Pearl Navy Dial) -->
+  <rect x="250" y="76" width="44" height="82" rx="7" fill="#7C4D31"/>
+  <rect x="250" y="250" width="44" height="80" rx="7" fill="#7C4D31"/>
+  <rect x="325" y="196" width="8" height="14" rx="2.5" fill="#94A3B8"/>
+  <circle cx="272" cy="204" r="56" fill="url(#silverRing2)"/>
+  <circle cx="272" cy="204" r="48" fill="#131D73"/>
+  <g stroke="#F8FAFC" stroke-width="2" stroke-linecap="round">
+    <line x1="272" y1="163" x2="272" y2="170"/>
+    <line x1="272" y1="238" x2="272" y2="245"/>
+    <line x1="231" y1="204" x2="238" y2="204"/>
+    <line x1="306" y1="204" x2="313" y2="204"/>
+  </g>
+  <line x1="272" y1="204" x2="253" y2="190" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="272" y1="204" x2="291" y2="180" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="272" cy="204" r="3.5" fill="#FFFFFF"/>
+
+  <defs>
+    <linearGradient id="silverRing" x1="64" y1="130" x2="200" y2="266" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="silverRing2" x1="216" y1="148" x2="328" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+</svg>

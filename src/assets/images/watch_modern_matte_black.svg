@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F6FA"/>
+  <ellipse cx="200" cy="368" rx="52" ry="8" fill="#0F172A" fill-opacity="0.14"/>
+  <!-- Matte Black Bracelet -->
+  <g fill="#1E293B" stroke="#0F172A" stroke-width="1.2">
+    <rect x="164" y="34" width="72" height="22" rx="3"/>
+    <rect x="164" y="58" width="72" height="22" rx="3"/>
+    <rect x="164" y="82" width="72" height="22" rx="3"/>
+    <rect x="164" y="106" width="72" height="22" rx="3"/>
+    <rect x="164" y="272" width="72" height="22" rx="3"/>
+    <rect x="164" y="296" width="72" height="22" rx="3"/>
+    <rect x="164" y="320" width="72" height="22" rx="3"/>
+    <rect x="164" y="344" width="72" height="20" rx="3"/>
+  </g>
+  <!-- Pushers & Crown -->
+  <rect x="279" y="156" width="11" height="12" rx="3" transform="rotate(28 279 156)" fill="#334155"/>
+  <rect x="285" y="190" width="13" height="20" rx="3" fill="#334155"/>
+  <rect x="275" y="232" width="11" height="12" rx="3" transform="rotate(-28 275 232)" fill="#334155"/>
+  <!-- Stealth Case -->
+  <circle cx="200" cy="200" r="88" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <circle cx="200" cy="200" r="76" fill="#181F32"/>
+  <!-- Subdials -->
+  <circle cx="200" cy="166" r="16" stroke="#334155" stroke-width="1.2" fill="#111827"/>
+  <circle cx="170" cy="205" r="15" stroke="#334155" stroke-width="1.2" fill="#111827"/>
+  <circle cx="230" cy="205" r="15" stroke="#334155" stroke-width="1.2" fill="#111827"/>
+  <!-- Indices -->
+  <g stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round">
+    <line x1="200" y1="133" x2="200" y2="142"/>
+    <line x1="200" y1="258" x2="200" y2="267"/>
+    <line x1="133" y1="200" x2="142" y2="200"/>
+    <line x1="258" y1="200" x2="267" y2="200"/>
+  </g>
+  <!-- Hands -->
+  <line x1="200" y1="200" x2="170" y2="176" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="234" y2="160" stroke="#E2E8F0" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="200" y1="208" x2="220" y2="250" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="5" fill="#E2E8F0"/>
+  <circle cx="200" cy="200" r="2" fill="#0F172A"/>
+</svg>

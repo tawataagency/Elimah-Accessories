@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #1e2b8f;
+  --brand-primary-hover: #141e6b;
+  --brand-primary-soft: rgba(30, 43, 143, 0.1);
+  --brand-secondary: #0f4c81;
+  --brand-accent-light: #c7d2fe;
+  --brand-background: #f6f7fb;
+  --brand-surface: #ffffff;
+  --brand-surface-alt: #eef0f8;
+  --brand-text: #0b1033;
+  --brand-muted: #5b6280;
+  --brand-border: #dfe3f0;
+  --brand-dark: #0b1259;
+  --brand-dark-elevated: #131d73;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", "IRANSansX", "Segoe UI", Tahoma, sans-serif;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly inside horizontal product/story carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle celestial dot pattern flanking the hero banner matching Elimah's moon logo */
+.hero-geo-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(11, 18, 89, 0.08) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Marquee keyframes for dual-row brand showcase */
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-forward {
+  animation: marquee-ltr 36s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-rtl 40s linear infinite;
+}
+
+.marquee-paused .animate-marquee-forward,
+.marquee-paused .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee-forward,
+  .animate-marquee-reverse {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
